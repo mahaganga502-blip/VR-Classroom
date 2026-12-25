@@ -1,0 +1,118 @@
+print("====================================")
+print("       VR CLASSROOM SYSTEM")
+print("====================================")
+student = input("Enter Student Name: ")
+courses = {
+    1: ["Python Programming", "Mr. Kumar"],
+    2: ["Data Science", "Ms. Priya"],
+    3: ["Artificial Intelligence", "Mr. Ravi"],
+    4: ["Web Development", "Ms. Anjali"]
+}
+while True:
+    print("\n========== VR CLASSROOM MENU ==========")
+    print("1. View Available Classes")
+    print("2. Join Virtual Classroom")
+    print("3. View Teacher Details")
+    print("4. View Study Materials")
+    print("5. Exit")
+    choice = input("\nEnter your choice: ")
+    if choice == "1":
+        print("\nAvailable Virtual Classes:")
+        for key, value in courses.items():
+            print(key, ".", value[0])
+    elif choice == "2":
+        print("\nAvailable Classes:")
+        for key, value in courses.items():
+            print(key, ".", value[0])
+        class_id = int(input("Enter class number: "))
+        if class_id in courses:
+            print("\nWelcome to Virtual Classroom!")
+            print("Student:", student)
+            print("Subject:", courses[class_id][0])
+            print("Teacher:", courses[class_id][1])
+            print("Status: Successfully Joined")
+        else:
+            print("Invalid Class Number!")
+    elif choice == "3":
+        print("\nTeacher Information:")
+        for key, value in courses.items():
+            print(value[0], "-", value[1])
+    elif choice == "4":
+        print("\nStudy Materials:")
+        print("1. Python Notes")
+        print("2. Data Science PDF")
+        print("3. AI Learning Materials")
+        print("4. Web Development Notes")
+    elif choice == "5":
+        print("\nThank you for using VR Classroom!")
+        print("Goodbye", student)
+        break
+    else:
+        print("Invalid choice! Please try again.")
+
+OUTPUT:
+Enter Student Name: maha
+
+========== VR CLASSROOM MENU ==========
+1. View Available Classes
+2. Join Virtual Classroom
+3. View Teacher Details
+4. View Study Materials
+5. Exit
+
+Enter your choice: 1
+
+Available Virtual Classes:
+1 . Python Programming
+2 . Data Science
+3 . Artificial Intelligence
+4 . Web Development
+
+========== VR CLASSROOM MENU ==========
+1. View Available Classes
+2. Join Virtual Classroom
+3. View Teacher Details
+4. View Study Materials
+5. Exit
+
+Enter your choice: 2
+
+Available Classes:
+1 . Python Programming
+2 . Data Science
+3 . Artificial Intelligence
+4 . Web Development
+Enter class number: 1
+
+Welcome to Virtual Classroom!
+Student: maha
+Subject: Python Programming
+Teacher: Mr. Kumar
+Status: Successfully Joined
+
+========== VR CLASSROOM MENU ==========
+1. View Available Classes
+2. Join Virtual Classroom
+3. View Teacher Details
+4. View Study Materials
+5. Exit
+
+Enter your choice: 3
+
+Teacher Information:
+Python Programming - Mr. Kumar
+Data Science - Ms. Priya
+Artificial Intelligence - Mr. Ravi
+Web Development - Ms. Anjali
+
+========== VR CLASSROOM MENU ==========
+1. View Available Classes
+2. Join Virtual Classroom
+3. View Teacher Details
+4. View Study Materials
+5. Exit
+
+Enter your choice: 5
+
+Thank you for using VR Classroom!
+Goodbye maha
